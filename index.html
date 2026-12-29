@@ -26,8 +26,8 @@
 <div>
 <h1><span>久坐，</span><span>不如久做。</span></h1>
 <p class="lede">连续坐满 45 分钟，久做弹一张小卡片，带你跟着木偶动 60 到 120 秒。大多数动作坐着就能做。</p>
-<div class="btns"><a class="btn solid" href="downloads/jiuzuo-0.1.0-windows-x64-setup.exe" download="久做_0.1.0_安装包.exe" data-get="win"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M1 3.2 8 2.2v6.3H1zM9 2 17 .9v7.6H9zM1 9.5h7v6.3l-7-1zM9 9.5h8v7.6L9 16z"/></svg>下载 Windows 版</a><a class="btn line" href="downloads/jiuzuo-0.1.0-android-arm64.apk" download="久做_0.1.0_安卓试用版.apk" data-get="android"><svg viewBox="0 0 18 18" aria-hidden="true"><path fill-rule="evenodd" d="M5 .8h8a1.8 1.8 0 0 1 1.8 1.8v12.8a1.8 1.8 0 0 1-1.8 1.8H5a1.8 1.8 0 0 1-1.8-1.8V2.6A1.8 1.8 0 0 1 5 .8Zm.1 2.4v9.9h7.8V3.2Zm2.6 11.1v1h2.6v-1Z"/></svg>下载安卓版</a></div>
-<p class="meta after-get" role="status">0.1.0 试用版，免费，不用注册。</p>
+<div class="btns"><a class="btn solid" href="downloads/jiuzuo-0.1.1-windows-x64-setup.exe" download="久做_0.1.1_安装包.exe" data-get="win"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M1 3.2 8 2.2v6.3H1zM9 2 17 .9v7.6H9zM1 9.5h7v6.3l-7-1zM9 9.5h8v7.6L9 16z"/></svg>下载 Windows 版</a><a class="btn line" href="downloads/jiuzuo-0.1.1-android-arm64.apk" download="久做_0.1.1_安卓试用版.apk" data-get="android"><svg viewBox="0 0 18 18" aria-hidden="true"><path fill-rule="evenodd" d="M5 .8h8a1.8 1.8 0 0 1 1.8 1.8v12.8a1.8 1.8 0 0 1-1.8 1.8H5a1.8 1.8 0 0 1-1.8-1.8V2.6A1.8 1.8 0 0 1 5 .8Zm.1 2.4v9.9h7.8V3.2Zm2.6 11.1v1h2.6v-1Z"/></svg>下载安卓版</a></div>
+<p class="meta after-get" role="status">0.1.1 试用版，免费，不用注册。</p>
 </div>
 <div class="dial">
 <div class="dial-view">
@@ -48,9 +48,9 @@
 <div class="story">
 <h2>到点叫你，跟着做完，天就亮了</h2>
 <div>
-<img class="card-shot" src="img/ui/ui-reminder.webp" width="880" height="400" loading="lazy" alt="提醒卡片：太阳下山了，动一动。推荐一节 90 秒的课，有开始拉伸、坐一分钟、稍后三个按钮">
+<img class="card-shot" src="img/ui/ui-reminder.webp" width="880" height="400" loading="lazy" alt="提醒卡片：太阳下山了，动一动。推荐一节 90 秒的课，可以换一节，有开始这节、1 分钟后、5 分钟后三个按钮">
 <h3>坐满时间，出现这张卡片</h3>
-<p>写明做哪一节、多长时间、要不要站起来。现在不方便，就点「稍后」。</p>
+<p>写明做哪一节、多长时间、要不要站起来。不想做这节就换一节，现在不方便就过 1 分钟或 5 分钟再来。你正在打字的话，光标还留在原来的地方。</p>
 </div>
 <div>
 <h3>木偶在前面做，你跟着做</h3>
@@ -69,7 +69,7 @@
 <div class="wrap grid">
 <div>
 <h2>哪里坐僵了，就练哪里</h2>
-<p class="intro">108 个动作，分到 14 个部位。可以单独做一个，也可以挑几个排成自己的一组，或者直接做排好的 13 节课。</p>
+<p class="intro">178 个动作，分到 14 个部位。可以单独做一个，也可以挑几个排成自己的一组，或者直接做排好的 27 节课。</p>
 <div class="chips" id="parts" role="group" aria-label="选一个部位"></div>
 <div class="move-now" aria-live="polite">
 <h3 id="move-name">伸个懒腰</h3>
@@ -100,11 +100,11 @@
 <div class="wrap grid">
 <div>
 <h2>它也知道什么时候别叫你</h2>
-<dl class="when"><div><dt>在开会</dt><dd>会议软件在前台时，只推荐坐着做、不出声的课，动作小，不惹眼。</dd></div><div><dt>在全屏演示</dt><dd>不弹卡片。关掉系统通知时也一样，等你忙完再说。</dd></div><div><dt>走开了</dt><dd>5 分钟没碰键盘鼠标，就当你离开了，计时清零，回来重新数。</dd></div><div><dt>正忙着</dt><dd>点「稍后」，5 分钟后再叫你。默认最多推三次。</dd></div><div><dt>用手机</dt><dd>手机不判断你坐没坐着。只在你设的时段里，离上次活动满 45 分钟叫一次，默认工作日 9 点到 18 点。</dd></div></dl>
+<dl class="when"><div><dt>在开会</dt><dd>会议软件在前台时，只推荐坐着做、不出声的课，动作小，不惹眼。</dd></div><div><dt>在全屏演示</dt><dd>不弹卡片。关掉系统通知时也一样，等你忙完再说。</dd></div><div><dt>走开了</dt><dd>5 分钟没碰键盘鼠标，就当你离开了，计时清零，回来重新数。</dd></div><div><dt>正忙着</dt><dd>点「1 分钟后」或「5 分钟后」，到点再叫你。一轮最多推几次可以设，默认三次。</dd></div><div><dt>用手机</dt><dd>手机不判断你坐没坐着。只在你设的时段里，离上次活动满 45 分钟叫一次，默认工作日 9 点到 18 点。</dd></div></dl>
 </div>
 <div class="phones">
 <img src="img/ui/ph-today.webp" width="780" height="1688" loading="lazy" alt="久做安卓版的今日页：坐了 27 分钟，今天练了 3 节">
-<img src="img/ui/ph-courses.webp" width="780" height="1688" loading="lazy" alt="久做安卓版的课程页：13 节课，可以按部位或感觉筛选">
+<img src="img/ui/ph-courses.webp" width="780" height="1688" loading="lazy" alt="久做安卓版的课程页：27 节课，可以按部位或感觉筛选">
 </div>
 </div>
 </section>
@@ -118,27 +118,27 @@
 <div class="cols">
 <article class="pack" id="win">
 <h3>Windows 版</h3>
-<p class="facts">0.1.0，6 MB，2026 年 12 月 28 日</p>
-<a class="btn solid" href="downloads/jiuzuo-0.1.0-windows-x64-setup.exe" download="久做_0.1.0_安装包.exe" data-get="win"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M1 3.2 8 2.2v6.3H1zM9 2 17 .9v7.6H9zM1 9.5h7v6.3l-7-1zM9 9.5h8v7.6L9 16z"/></svg>下载 Windows 版</a>
+<p class="facts">0.1.1，6 MB，2026 年 12 月 29 日</p>
+<a class="btn solid" href="downloads/jiuzuo-0.1.1-windows-x64-setup.exe" download="久做_0.1.1_安装包.exe" data-get="win"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M1 3.2 8 2.2v6.3H1zM9 2 17 .9v7.6H9zM1 9.5h7v6.3l-7-1zM9 9.5h8v7.6L9 16z"/></svg>下载 Windows 版</a>
 <h4>安装前看一眼</h4>
 <ul>
 <li>适用 64 位的 Windows 10 和 11，不需要管理员权限。</li>
 <li>试用版还没有购买代码签名，Windows 可能提示「已保护你的电脑」。确认文件是从这里下载的，再点「更多信息」，选「仍要运行」。</li>
 <li>装好后它待在右下角托盘里，点图标打开。</li>
 </ul>
-<details><summary>核对文件（SHA-256）</summary><code>18c9adc80d678e08cd0496e15e457291899ef644f5caef5a3b8642a3146318c1</code></details>
+<details><summary>核对文件（SHA-256）</summary><code>e154138b98b3f8f297f36f96a2cc571f54e029383ac920cce6774969a681c5d7</code></details>
 </article>
 <article class="pack" id="android">
 <h3>安卓版</h3>
-<p class="facts">0.1.0 试用版，24 MB，2026 年 12 月 29 日</p>
-<a class="btn solid" href="downloads/jiuzuo-0.1.0-android-arm64.apk" download="久做_0.1.0_安卓试用版.apk" data-get="android"><svg viewBox="0 0 18 18" aria-hidden="true"><path fill-rule="evenodd" d="M5 .8h8a1.8 1.8 0 0 1 1.8 1.8v12.8a1.8 1.8 0 0 1-1.8 1.8H5a1.8 1.8 0 0 1-1.8-1.8V2.6A1.8 1.8 0 0 1 5 .8Zm.1 2.4v9.9h7.8V3.2Zm2.6 11.1v1h2.6v-1Z"/></svg>下载安卓版</a>
+<p class="facts">0.1.1 试用版，24 MB，2026 年 12 月 29 日</p>
+<a class="btn solid" href="downloads/jiuzuo-0.1.1-android-arm64.apk" download="久做_0.1.1_安卓试用版.apk" data-get="android"><svg viewBox="0 0 18 18" aria-hidden="true"><path fill-rule="evenodd" d="M5 .8h8a1.8 1.8 0 0 1 1.8 1.8v12.8a1.8 1.8 0 0 1-1.8 1.8H5a1.8 1.8 0 0 1-1.8-1.8V2.6A1.8 1.8 0 0 1 5 .8Zm.1 2.4v9.9h7.8V3.2Zm2.6 11.1v1h2.6v-1Z"/></svg>下载安卓版</a>
 <h4>安装前看一眼</h4>
 <ul>
 <li>适用安卓 10 及以上的 64 位手机。不是从应用商店安装，手机会问你是否允许，也可能提示「未验证」。</li>
 <li>这一版还没在足够多的手机上试过。锁屏后准不准时，可以在「设置」里点「试响一次」自己看看。</li>
 <li>以后换正式版，可能要先卸载再安装。更新前记得在「设置」里导出记录。</li>
 </ul>
-<details><summary>核对文件（SHA-256）</summary><code>ad2d23d5eee0bb08733396b066dfc69c88b15df2bb50e83d3a68e9e3caf6268b</code></details>
+<details><summary>核对文件（SHA-256）</summary><code>ae00cad35a98fac60d8d85cbb2a2410c7f26bcf4da3ee56943a4e3b794b90342</code></details>
 </article>
 </div>
 <p class="after after-get" role="status"></p>

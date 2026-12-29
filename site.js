@@ -174,7 +174,7 @@ if (fb) {
   const text = () => {
     const d = new FormData(fb);
     const model = d.get('model').trim();
-    return [`类型：${d.get('kind')}`, `版本：久做 0.1.0，${d.get('device')}`, ...(model ? [`系统或机型：${model}`] : []), '', d.get('body').trim()].join('\n');
+    return [`类型：${d.get('kind')}`, `版本：久做 0.1.1，${d.get('device')}`, ...(model ? [`系统或机型：${model}`] : []), '', d.get('body').trim()].join('\n');
   };
   const ready = () => {
     if (fb.elements.body.value.trim()) return true;
